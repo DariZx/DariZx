@@ -37,7 +37,7 @@ public class DariZx : MonoBehaviour
 
 - 🎯 I design, code, polish and publish my own mobile games — start to finish.
 - ⚡ I love **fast, snackable gameplay**: 60-second rounds, satisfying blasts, “one more try” loops.
-- 🌍 Building for players everywhere — one of my games ships in **15+ languages**.
+- 🌍 Building for players everywhere — one of my games ships in **19 languages**.
 - 🔭 Always prototyping the next idea in Unity.
 
 ## 🎮 Games I've Shipped
@@ -46,7 +46,7 @@ public class DariZx : MonoBehaviour
   <tr>
     <td align="center" width="33%" valign="top">
       <a href="https://play.google.com/store/apps/details?id=com.darizx.chainfever">
-        <img src="https://play-lh.googleusercontent.com/Cb2mWqK7sHSIXEGCkZjd5jvOyYTnlfPcWB0oQm2lmhRwLsK9qeyYORs9zNBR75wnW747S5GdGLn4brQBcEgatg=w240-h240" width="110" alt="Chain Fever icon" />
+        <img src="https://play-lh.googleusercontent.com/hTjD02387imdlG3VDwah8ZBWqMSo7zIl1PGslKtX5YQfdPNhq6qezwNiw2FYyqj9gzD5imTba0f_7TytMdFb=w240-h240" width="110" alt="Chain Fever icon" />
       </a>
       <h3>Chain Fever</h3>
       <img src="https://img.shields.io/badge/Arcade-Tap_to_Blast-F472B6?style=flat-square" alt="Arcade" />
@@ -54,22 +54,22 @@ public class DariZx : MonoBehaviour
       <a href="https://play.google.com/store/apps/details?id=com.darizx.chainfever"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
     </td>
     <td align="center" width="33%" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=com.DariZx.LexyLetterWordBlast">
-        <img src="https://play-lh.googleusercontent.com/QiRf71DQl1oN1hICip3aOayg5RpcMadRS_J9zQwzMq8Nc7DsT8oRKv_FWVAmY-umnACYc7xdtj2rha89SloTGQ=w240-h240" width="110" alt="Lexy Letter icon" />
+      <a href="https://play.google.com/store/apps/details?id=com.DariZxStudio.LexyLetter">
+        <img src="https://play-lh.googleusercontent.com/tXpjmH-SccBt91hHf92BobwHU67FTV4YusUa3ZXEuSf-2TxnlKCh8bfJ--RudDzXIM5VS3Ktsn14Qgl2w04bjqw=w240-h240" width="110" alt="Lexy Letter icon" />
       </a>
-      <h3>Lexy Letter: Word Blast</h3>
-      <img src="https://img.shields.io/badge/Word-15%2B_Languages-22D3EE?style=flat-square" alt="Word game" />
-      <p>Connect letters, find words and race the clock in 60-second battles — with bombs, stars and custom missions.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.DariZx.LexyLetterWordBlast"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
+      <h3>Lexy Letter: Word Search</h3>
+      <img src="https://img.shields.io/badge/Word_Search-19_Languages-22D3EE?style=flat-square" alt="Word search" />
+      <p>Swipe to find hidden words under a starry night sky — 14 themed chapters, 4 modes and a brand-new daily puzzle.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.DariZxStudio.LexyLetter"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
     </td>
     <td align="center" width="33%" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=com.DariZx.RoadboundAlien">
+      <a href="https://play.google.com/store/apps/details?id=com.darizx.gamealien">
         <img src="https://play-lh.googleusercontent.com/RME4oaQrWNq-PJxaZ0X8bbaWdJPLDtNbxFIcydXxxc_3MW6p3JGnhfBibcM2xZh-RCd7OKSNBfDeqMppaD1U=w240-h240" width="110" alt="Roadbound Alien icon" />
       </a>
       <h3>Roadbound Alien</h3>
       <img src="https://img.shields.io/badge/Action-Physics_Levels-A78BFA?style=flat-square" alt="Action" />
       <p>An alien stranded on Earth needs a way home. Dodge traffic, master tricky physics levels and beat the Final Challenge.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.DariZx.RoadboundAlien"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.darizx.gamealien"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
     </td>
   </tr>
 </table>
@@ -83,7 +83,7 @@ public class DariZx : MonoBehaviour
 ## 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,dotnet,visualstudio,vscode,androidstudio,git,github,html,css&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=unity,cs,dotnet,visualstudio,vscode,androidstudio,git,github&perline=8" alt="Tech stack" />
 </p>
 
 <p align="center">
@@ -92,12 +92,6 @@ public class DariZx : MonoBehaviour
   <img src="https://img.shields.io/badge/Leonardo.AI-6D28D9?style=flat-square" alt="Leonardo.AI" />
   <img src="https://img.shields.io/badge/Clipchamp-5B2C6F?style=flat-square" alt="Clipchamp" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
-</p>
-
-## 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=DariZx&hide_border=true&border_radius=16&background=0B0A1F&ring=A78BFA&fire=F472B6&currStreakLabel=22D3EE&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&stroke=2A1550" alt="GitHub streak" />
 </p>
 
 ## 📫 Let's Connect
