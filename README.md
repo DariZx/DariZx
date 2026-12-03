@@ -7,32 +7,16 @@
 </a>
 
 <p>
-  <a href="https://play.google.com/store/apps/details?id=com.darizx.chainfever"><img src="assets/ui/btn-play.svg" height="44" alt="Google Play · 3 Games Live" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/mustafa-durmu%C5%9F-818921320/"><img src="assets/ui/btn-linkedin.svg" height="44" alt="LinkedIn · Connect" /></a>&nbsp;
-  <a href="mailto:darizxstudio@gmail.com"><img src="assets/ui/btn-email.svg" height="44" alt="Email · Say Hi" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.darizx.chainfever"><img src="assets/ui/btn-play.svg" height="44" alt="Google Play" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/mustafa-durmu%C5%9F-818921320/"><img src="assets/ui/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:darizxstudio@gmail.com"><img src="assets/ui/btn-email.svg" height="44" alt="Email" /></a>
 </p>
 
 </div>
 
 ## 👾 About Me
 
-```csharp
-public class DariZx : MonoBehaviour
-{
-    public string   role         = "Indie Game Developer";
-    public string[] stack        = { "Unity", "C#", ".NET" };
-    public string   platform     = "Android · Google Play";
-    public int      gamesShipped = 3;
-
-    void Update()
-    {
-        var idea = Brainstorm();
-        Prototype(idea);
-        Polish();
-        Ship();          // concept → Play Store, all solo
-    }
-}
-```
+<img src="assets/code.svg" width="100%" alt="DariZx.cs — Unity MonoBehaviour: Indie Game Developer · Unity, C#, .NET · Android / Google Play · Chain Fever, Lexy Letter, Roadbound Alien" />
 
 - 🎯 I design, code, polish and publish my own mobile games — start to finish.
 - ⚡ I love **fast, snackable gameplay**: 60-second rounds, satisfying blasts, “one more try” loops.
@@ -77,7 +61,7 @@ public class DariZx : MonoBehaviour
 ## 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,dotnet,visualstudio,vscode,androidstudio,git,github&perline=8" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=unity,cs,dotnet,visualstudio,vscode,git,github&perline=8" alt="Tech stack" />
 </p>
 
 <p align="center">
