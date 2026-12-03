@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="54" viewBox="0 0 196 54" role="img" aria-label="Get it on Google Play">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="0.5" stop-color="#f472b6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f1842"/><stop offset="1" stop-color="#0b0a1f"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="194" height="52" rx="14" fill="url(#f)" stroke="url(#b)" stroke-width="2"/>
+  <path d="M20 14 L44 27 L20 40 Z" fill="url(#b)" stroke="url(#b)" stroke-width="2" stroke-linejoin="round"/>
+  <text x="58" y="22" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1.5" fill="#c4b5fd">GET IT ON</text>
+  <text x="57" y="42" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#ffffff">Google Play</text>
+</svg>

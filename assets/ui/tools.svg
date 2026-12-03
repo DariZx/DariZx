@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="898" height="222" viewBox="0 0 898 222" role="img" aria-label="Publishing, monetization and services: Google Play Console, AdMob, Google Ads, Google Play Games Services, Google Analytics, Clipchamp, Claude">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0a1f"/><stop offset="1" stop-color="#1d1846"/></linearGradient>
+    <linearGradient id="tf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f1842"/><stop offset="1" stop-color="#14112f"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="896" height="220" rx="22" fill="url(#bg)" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="2"/>
+  <g transform="translate(20 20)">
+    <rect width="204" height="84" rx="16" fill="url(#tf)" stroke="#01875f" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="36" cy="42" r="21" fill="#01875f"/>
+    <g transform="translate(36 42)"><path d="M-5 -9 L10 0 L-5 9 Z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></g>
+    <text x="68" y="38" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f5f3ff">Play Console</text>
+    <text x="68" y="58" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#a5a3c4">Publishing</text>
+  </g>
+  <g transform="translate(238 20)">
+    <rect width="204" height="84" rx="16" fill="url(#tf)" stroke="#ea4335" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="36" cy="42" r="21" fill="#ea4335"/>
+    <g transform="translate(36 42)"><text x="0" y="7" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#fff">$</text></g>
+    <text x="68" y="38" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f5f3ff">AdMob</text>
+    <text x="68" y="58" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#a5a3c4">Monetization</text>
+  </g>
+  <g transform="translate(456 20)">
+    <rect width="204" height="84" rx="16" fill="url(#tf)" stroke="#4285f4" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="36" cy="42" r="21" fill="#4285f4"/>
+    <g transform="translate(36 42)"><rect x="-3" y="-11" width="7" height="22" rx="3.5" fill="#fff" transform="rotate(30)"/><circle cx="-7" cy="6" r="4" fill="#fff"/></g>
+    <text x="68" y="38" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f5f3ff">Google Ads</text>
+    <text x="68" y="58" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#a5a3c4">User acquisition</text>
+  </g>
+  <g transform="translate(674 20)">
+    <rect width="204" height="84" rx="16" fill="url(#tf)" stroke="#34a853" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="36" cy="42" r="21" fill="#34a853"/>
+    <g transform="translate(36 42)"><path d="M-7 -9 H7 V-3 A7 7 0 0 1 -7 -3 Z" fill="#fff"/><path d="M-7 -7 H-10 V-4 A4 4 0 0 0 -6 0 M7 -7 H10 V-4 A4 4 0 0 1 6 0" fill="none" stroke="#fff" stroke-width="2"/><rect x="-1.5" y="3" width="3" height="4" fill="#fff"/><rect x="-6" y="7" width="12" height="3" rx="1.5" fill="#fff"/></g>
+    <text x="68" y="38" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f5f3ff">Play Games</text>
+    <text x="68" y="58" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#a5a3c4">Achievements &amp; Saves</text>
+  </g>
+  <g transform="translate(129 118)">
+    <rect width="204" height="84" rx="16" fill="url(#tf)" stroke="#f9ab00" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="36" cy="42" r="21" fill="#f9ab00"/>
+    <g transform="translate(36 42)"><rect x="-10" y="2" width="5.5" height="8" rx="2.75" fill="#fff"/><rect x="-2.75" y="-4" width="5.5" height="14" rx="2.75" fill="#fff"/><rect x="4.5" y="-10" width="5.5" height="20" rx="2.75" fill="#fff"/></g>
+    <text x="68" y="38" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f5f3ff">Analytics</text>
+    <text x="68" y="58" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#a5a3c4">Player insights</text>
+  </g>
+  <g transform="translate(347 118)">
+    <rect width="204" height="84" rx="16" fill="url(#tf)" stroke="#8b5cf6" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="36" cy="42" r="21" fill="#8b5cf6"/>
+    <g transform="translate(36 42)"><rect x="-10" y="-7" width="20" height="14" rx="3.5" fill="none" stroke="#fff" stroke-width="2"/><path d="M-3 -3.5 L4 0 L-3 3.5 Z" fill="#fff"/></g>
+    <text x="68" y="38" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f5f3ff">Clipchamp</text>
+    <text x="68" y="58" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#a5a3c4">Trailers &amp; video</text>
+  </g>
+  <g transform="translate(565 118)">
+    <rect width="204" height="84" rx="16" fill="url(#tf)" stroke="#d97757" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="36" cy="42" r="21" fill="#d97757"/>
+    <g transform="translate(36 42)"><g stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M0 -10 V10"/><path d="M-8.7 -5 L8.7 5"/><path d="M-8.7 5 L8.7 -5"/></g></g>
+    <text x="68" y="38" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f5f3ff">Claude</text>
+    <text x="68" y="58" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#a5a3c4">AI pair developer</text>
+  </g>
+</svg>

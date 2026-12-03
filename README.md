@@ -7,10 +7,9 @@
 </a>
 
 <p>
-  <a href="https://play.google.com/store/apps/details?id=com.darizx.chainfever"><img src="https://img.shields.io/badge/Google_Play-3_Games_Live-8B5CF6?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a>
-  <a href="https://www.linkedin.com/in/mustafa-durmu%C5%9F-818921320/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:darizxstudio@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-F472B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=DariZx&label=Profile+views&color=22d3ee&style=for-the-badge" alt="Profile views" />
+  <a href="https://play.google.com/store/apps/details?id=com.darizx.chainfever"><img src="assets/ui/btn-play.svg" height="44" alt="Google Play · 3 Games Live" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/mustafa-durmu%C5%9F-818921320/"><img src="assets/ui/btn-linkedin.svg" height="44" alt="LinkedIn · Connect" /></a>&nbsp;
+  <a href="mailto:darizxstudio@gmail.com"><img src="assets/ui/btn-email.svg" height="44" alt="Email · Say Hi" /></a>
 </p>
 
 </div>
@@ -38,6 +37,7 @@ public class DariZx : MonoBehaviour
 - 🎯 I design, code, polish and publish my own mobile games — start to finish.
 - ⚡ I love **fast, snackable gameplay**: 60-second rounds, satisfying blasts, “one more try” loops.
 - 🌍 Building for players everywhere — one of my games ships in **19 languages**.
+- 🏆 I wire up **Google Play Games Services** — achievements, leaderboards and cloud saves.
 - 🔭 Always prototyping the next idea in Unity.
 
 ## 🎮 Games I've Shipped
@@ -49,36 +49,30 @@ public class DariZx : MonoBehaviour
         <img src="https://play-lh.googleusercontent.com/hTjD02387imdlG3VDwah8ZBWqMSo7zIl1PGslKtX5YQfdPNhq6qezwNiw2FYyqj9gzD5imTba0f_7TytMdFb=w240-h240" width="110" alt="Chain Fever icon" />
       </a>
       <h3>Chain Fever</h3>
-      <img src="https://img.shields.io/badge/Arcade-Tap_to_Blast-F472B6?style=flat-square" alt="Arcade" />
+      <img src="assets/ui/tag-arcade.svg" height="30" alt="Arcade · Tap to Blast" />
       <p>Blast groups of same-colored blocks to earn extra time and chase a high score — before the 60-second clock runs out.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.darizx.chainfever"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.darizx.chainfever"><img src="assets/ui/store-play.svg" height="50" alt="Get it on Google Play" /></a>
     </td>
     <td align="center" width="33%" valign="top">
       <a href="https://play.google.com/store/apps/details?id=com.DariZxStudio.LexyLetter">
         <img src="https://play-lh.googleusercontent.com/tXpjmH-SccBt91hHf92BobwHU67FTV4YusUa3ZXEuSf-2TxnlKCh8bfJ--RudDzXIM5VS3Ktsn14Qgl2w04bjqw=w240-h240" width="110" alt="Lexy Letter icon" />
       </a>
       <h3>Lexy Letter: Word Search</h3>
-      <img src="https://img.shields.io/badge/Word_Search-19_Languages-22D3EE?style=flat-square" alt="Word search" />
+      <img src="assets/ui/tag-word.svg" height="30" alt="Word Search · 19 Languages" />
       <p>Swipe to find hidden words under a starry night sky — 14 themed chapters, 4 modes and a brand-new daily puzzle.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.DariZxStudio.LexyLetter"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.DariZxStudio.LexyLetter"><img src="assets/ui/store-play.svg" height="50" alt="Get it on Google Play" /></a>
     </td>
     <td align="center" width="33%" valign="top">
       <a href="https://play.google.com/store/apps/details?id=com.darizx.gamealien">
         <img src="https://play-lh.googleusercontent.com/RME4oaQrWNq-PJxaZ0X8bbaWdJPLDtNbxFIcydXxxc_3MW6p3JGnhfBibcM2xZh-RCd7OKSNBfDeqMppaD1U=w240-h240" width="110" alt="Roadbound Alien icon" />
       </a>
       <h3>Roadbound Alien</h3>
-      <img src="https://img.shields.io/badge/Action-Physics_Levels-A78BFA?style=flat-square" alt="Action" />
+      <img src="assets/ui/tag-action.svg" height="30" alt="Action · Physics Levels" />
       <p>An alien stranded on Earth needs a way home. Dodge traffic, master tricky physics levels and beat the Final Challenge.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.darizx.gamealien"><img src="https://img.shields.io/badge/Get_it_on-Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" /></a>
+      <a href="https://play.google.com/store/apps/details?id=com.darizx.gamealien"><img src="assets/ui/store-play.svg" height="50" alt="Get it on Google Play" /></a>
     </td>
   </tr>
 </table>
-
-## 🧪 Open Source
-
-| Project | What it is |
-| :--- | :--- |
-| 🕹️ **[unity-movement-foundations](https://github.com/DariZx/unity-movement-foundations)** | A Unity project comparing the **Legacy vs New Input System**, with frame-independent physics and smooth camera follow. |
 
 ## 🛠️ Tech Stack & Tools
 
@@ -87,11 +81,7 @@ public class DariZx : MonoBehaviour
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Google_Play_Console-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play Console" />
-  <img src="https://img.shields.io/badge/AdMob-EA4335?style=flat-square&logo=googleadmob&logoColor=white" alt="AdMob" />
-  <img src="https://img.shields.io/badge/Leonardo.AI-6D28D9?style=flat-square" alt="Leonardo.AI" />
-  <img src="https://img.shields.io/badge/Clipchamp-5B2C6F?style=flat-square" alt="Clipchamp" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
+  <img src="assets/ui/tools.svg" width="100%" alt="Google Play Console, AdMob, Google Ads, Play Games Services, Google Analytics, Clipchamp, Claude" />
 </p>
 
 ## 📫 Let's Connect
@@ -99,8 +89,8 @@ public class DariZx : MonoBehaviour
 <p align="center">
   Got feedback on one of my games, a collab idea, or just want to talk game dev? My inbox is open.
   <br /><br />
-  <a href="mailto:darizxstudio@gmail.com"><img src="https://img.shields.io/badge/darizxstudio@gmail.com-F472B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/mustafa-durmu%C5%9F-818921320/"><img src="https://img.shields.io/badge/Mustafa_Durmuş-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:darizxstudio@gmail.com"><img src="assets/ui/btn-email-full.svg" height="44" alt="darizxstudio@gmail.com" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/mustafa-durmu%C5%9F-818921320/"><img src="assets/ui/btn-linkedin-full.svg" height="44" alt="LinkedIn · Mustafa Durmuş" /></a>
 </p>
 
 <img src="assets/footer.svg" alt="Thanks for stopping by — game on!" width="100%" />
